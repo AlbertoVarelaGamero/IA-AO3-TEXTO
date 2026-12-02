@@ -1,0 +1,8 @@
+pandas
+matplotlib
+youtube-comment-downloader
+langdetect
+pysentimiento
+transformers
+torch
+ipykernel
